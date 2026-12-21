@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" role="img" aria-label="HR Solutions">
+  <rect width="180" height="180" rx="40" fill="#10B981"/>
+  <rect x="32" y="46" width="20" height="88" rx="3" fill="#FFFFFF"/>
+  <rect x="68" y="46" width="20" height="88" rx="3" fill="#FFFFFF"/>
+  <rect x="52" y="80" width="16" height="20" fill="#FFFFFF"/>
+  <rect x="102" y="46" width="20" height="88" rx="3" fill="#FFFFFF"/>
+  <path fill="#FFFFFF" d="M122 46h23c13 0 21.5 8 21.5 20.2 0 8.8-4.6 15.6-12.2 18.7L168 134h-22.2l-13-34.4H122V134h-20V46h20zm0 18v22.4h8c5.6 0 9-3.4 9-11.2s-3.4-11.2-9-11.2h-8z"/>
+</svg>

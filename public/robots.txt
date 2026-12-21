@@ -1,0 +1,19 @@
+User-agent: *
+Allow: /
+Allow: /about
+Allow: /careers
+Allow: /login
+Allow: /register
+
+Disallow: /dashboard
+Disallow: /apply
+Disallow: /application-status
+Disallow: /my-points
+Disallow: /employees
+Disallow: /attendance
+Disallow: /payroll
+Disallow: /admin/
+Disallow: /home
+Disallow: /team/
+
+Sitemap: https://hr-solutions-v2.vercel.app/sitemap.xml

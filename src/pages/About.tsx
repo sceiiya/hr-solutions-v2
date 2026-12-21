@@ -1,6 +1,10 @@
 import { Users, Award, FileText, Shield, Heart, Target } from 'lucide-react';
+import { usePageSeo } from '../hooks/usePageSeo';
+import { PAGE_SEO } from '../seo/pages';
 
 export function About() {
+  usePageSeo(PAGE_SEO.about);
+
   return (
     <div className="max-w-4xl mx-auto py-8">
       <div className="text-center mb-10">
@@ -86,19 +90,19 @@ export function About() {
         </div>
         <div className="grid md:grid-cols-3 gap-6">
           <div>
-            <h4 className="font-bold text-lg mb-2">People First</h4>
+            <h3 className="font-bold text-lg mb-2">People First</h3>
             <p className="text-emerald-100">
               We believe every employee is valuable. Our tools help you treat them that way.
             </p>
           </div>
           <div>
-            <h4 className="font-bold text-lg mb-2">Simplicity</h4>
+            <h3 className="font-bold text-lg mb-2">Simplicity</h3>
             <p className="text-emerald-100">
               HR doesn't have to be complicated. We make it simple and intuitive.
             </p>
           </div>
           <div>
-            <h4 className="font-bold text-lg mb-2">Transparency</h4>
+            <h3 className="font-bold text-lg mb-2">Transparency</h3>
             <p className="text-emerald-100">
               Clear processes, visible statuses, and open communication at every step.
             </p>

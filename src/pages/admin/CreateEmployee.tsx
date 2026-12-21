@@ -4,8 +4,11 @@ import { useData } from '../../context/DataContext';
 import { jobPositions } from '../../data/seedData';
 import { UserPlus, CheckCircle } from 'lucide-react';
 import type { UserRole } from '../../types';
+import { usePageSeo } from '../../hooks/usePageSeo';
+import { PAGE_SEO } from '../../seo/pages';
 
 export function CreateEmployee() {
+  usePageSeo(PAGE_SEO.adminCreateEmployee);
   const { createEmployee } = useData();
   const navigate = useNavigate();
   const [success, setSuccess] = useState(false);
@@ -54,7 +57,7 @@ export function CreateEmployee() {
       <div className="max-w-2xl mx-auto py-12 text-center">
         <div className="bg-white rounded-lg shadow-lg p-8">
           <CheckCircle className="w-16 h-16 text-emerald-500 mx-auto mb-4" />
-          <h2 className="text-2xl font-bold text-slate-800 mb-2">Employee Created!</h2>
+          <h1 className="text-2xl font-bold text-slate-800 mb-2">Employee Created!</h1>
           <p className="text-slate-600">
             {formData.firstName} {formData.lastName} has been added to the system.
           </p>
@@ -72,9 +75,9 @@ export function CreateEmployee() {
       
       <form onSubmit={handleSubmit} className="bg-white rounded-lg shadow-md p-6">
         {/* Personal Information */}
-        <h3 className="text-lg font-semibold text-slate-700 mb-4 border-b pb-2">
+        <h2 className="text-lg font-semibold text-slate-700 mb-4 border-b pb-2">
           Personal Information
-        </h3>
+        </h2>
         
         <div className="grid md:grid-cols-3 gap-4 mb-6">
           <div>
@@ -137,9 +140,9 @@ export function CreateEmployee() {
         </div>
 
         {/* Job Information */}
-        <h3 className="text-lg font-semibold text-slate-700 mb-4 border-b pb-2">
+        <h2 className="text-lg font-semibold text-slate-700 mb-4 border-b pb-2">
           Job Information
-        </h3>
+        </h2>
         
         <div className="grid md:grid-cols-3 gap-4 mb-6">
           <div>
@@ -192,9 +195,9 @@ export function CreateEmployee() {
         </div>
 
         {/* Address */}
-        <h3 className="text-lg font-semibold text-slate-700 mb-4 border-b pb-2">
+        <h2 className="text-lg font-semibold text-slate-700 mb-4 border-b pb-2">
           Address
-        </h3>
+        </h2>
         
         <div className="grid md:grid-cols-3 gap-4 mb-4">
           <div>

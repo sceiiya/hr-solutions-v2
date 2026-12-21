@@ -5,8 +5,11 @@ import { useData } from '../context/DataContext';
 import { jobPositions } from '../data/seedData';
 import type { JobOpening } from '../types';
 import { CheckCircle } from 'lucide-react';
+import { usePageSeo } from '../hooks/usePageSeo';
+import { PAGE_SEO } from '../seo/pages';
 
 export function Apply() {
+  usePageSeo(PAGE_SEO.apply);
   const { user } = useAuth();
   const { submitApplication } = useData();
   const navigate = useNavigate();
@@ -76,7 +79,7 @@ export function Apply() {
       <div className="max-w-2xl mx-auto py-12 text-center">
         <div className="bg-white rounded-lg shadow-lg p-8">
           <CheckCircle className="w-16 h-16 text-emerald-500 mx-auto mb-4" />
-          <h2 className="text-2xl font-bold text-slate-800 mb-2">Application Submitted!</h2>
+          <h1 className="text-2xl font-bold text-slate-800 mb-2">Application Submitted!</h1>
           <p className="text-slate-600 mb-4">
             Thank you for trusting us here in HR Solutions. We've received your application and will review it shortly.
           </p>
