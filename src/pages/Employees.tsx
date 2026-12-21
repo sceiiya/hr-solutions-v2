@@ -1,7 +1,10 @@
 import { useData } from '../context/DataContext';
 import { Users, Mail, Briefcase, MapPin } from 'lucide-react';
+import { usePageSeo } from '../hooks/usePageSeo';
+import { PAGE_SEO } from '../seo/pages';
 
 export function Employees() {
+  usePageSeo(PAGE_SEO.employees);
   const { getEmployees } = useData();
   const employees = getEmployees().filter(e => e.role === 'employee' || e.role === 'admin');
 

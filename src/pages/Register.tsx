@@ -1,8 +1,11 @@
 import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
+import { usePageSeo } from '../hooks/usePageSeo';
+import { PAGE_SEO } from '../seo/pages';
 
 export function Register() {
+  usePageSeo(PAGE_SEO.register);
   const [formData, setFormData] = useState({
     firstName: '',
     lastName: '',
@@ -63,9 +66,9 @@ export function Register() {
     <div className="min-h-[calc(100vh-70px)] flex items-center justify-center py-8">
       <div className="w-full max-w-md">
         <div className="bg-white rounded-lg shadow-lg overflow-hidden">
-          <div className="ps-4 py-3 font-bold text-xl text-slate-50 bg-emerald-400">
+          <h1 className="ps-4 py-3 font-bold text-xl text-slate-50 bg-emerald-400">
             Register
-          </div>
+          </h1>
           
           <div className="p-6 bg-emerald-300 bg-opacity-10">
             <form onSubmit={handleSubmit}>

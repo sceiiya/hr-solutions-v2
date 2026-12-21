@@ -1,4 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
-  <rect width="100" height="100" rx="20" fill="#10B981"/>
-  <text x="50" y="65" font-family="Arial, sans-serif" font-size="50" font-weight="bold" fill="white" text-anchor="middle">HR</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="HR Solutions">
+  <rect width="64" height="64" rx="14" fill="#10B981"/>
+  <rect x="11" y="16" width="7" height="32" rx="1" fill="#FFFFFF"/>
+  <rect x="24" y="16" width="7" height="32" rx="1" fill="#FFFFFF"/>
+  <rect x="18" y="28.5" width="6" height="7" fill="#FFFFFF"/>
+  <rect x="36" y="16" width="7" height="32" rx="1" fill="#FFFFFF"/>
+  <path fill="#FFFFFF" d="M43 16h8.2c4.6 0 7.6 2.8 7.6 7.1 0 3.1-1.6 5.5-4.3 6.6L59.8 48H52l-4.6-12.2H43V48h-7V16h7zm0 6.4v8h2.8c2 0 3.2-1.2 3.2-4s-1.2-4-3.2-4H43z"/>
 </svg>

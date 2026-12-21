@@ -1,8 +1,11 @@
 import { useState } from 'react';
 import { useData } from '../../context/DataContext';
 import { Award, CheckCircle, AlertCircle } from 'lucide-react';
+import { usePageSeo } from '../../hooks/usePageSeo';
+import { PAGE_SEO } from '../../seo/pages';
 
 export function AwardPoints() {
+  usePageSeo(PAGE_SEO.adminAwardPoints);
   const { getEmployees, awardPoints, getPointsByUser } = useData();
   const [selectedEmployee, setSelectedEmployee] = useState('');
   const [points, setPoints] = useState('');

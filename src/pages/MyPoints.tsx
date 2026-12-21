@@ -2,11 +2,14 @@ import { useState } from 'react';
 import { useAuth } from '../context/AuthContext';
 import { useData } from '../context/DataContext';
 import { Award, TrendingUp, TrendingDown, DollarSign, CheckCircle, AlertCircle } from 'lucide-react';
+import { usePageSeo } from '../hooks/usePageSeo';
+import { PAGE_SEO } from '../seo/pages';
 
 export function MyPoints() {
   const { user } = useAuth();
   const { getPointsByUser, claimTaskPoints, convertPoints, getActivitiesByUser } = useData();
   const [message, setMessage] = useState<{ type: 'success' | 'error'; text: string } | null>(null);
+  usePageSeo(PAGE_SEO.myPoints);
 
   if (!user) return null;
 

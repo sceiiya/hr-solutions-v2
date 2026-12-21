@@ -3,8 +3,11 @@ import { Link } from 'react-router-dom';
 import { useData } from '../../context/DataContext';
 import { Users, Edit, Trash2, UserPlus, Eye } from 'lucide-react';
 import type { User } from '../../types';
+import { usePageSeo } from '../../hooks/usePageSeo';
+import { PAGE_SEO } from '../../seo/pages';
 
 export function AdminEmployees() {
+  usePageSeo(PAGE_SEO.adminEmployees);
   const { getEmployees, archiveEmployee, getPointsByUser } = useData();
   const [viewingEmployee, setViewingEmployee] = useState<User | null>(null);
   const [confirmDelete, setConfirmDelete] = useState<string | null>(null);

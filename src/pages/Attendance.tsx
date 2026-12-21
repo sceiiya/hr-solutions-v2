@@ -1,7 +1,10 @@
 import { useState } from 'react';
 import { Clock, CheckCircle, Calendar, TrendingUp } from 'lucide-react';
+import { usePageSeo } from '../hooks/usePageSeo';
+import { PAGE_SEO } from '../seo/pages';
 
 export function Attendance() {
+  usePageSeo(PAGE_SEO.attendance);
   const [checkedIn, setCheckedIn] = useState(false);
   const [checkInTime, setCheckInTime] = useState<Date | null>(null);
 

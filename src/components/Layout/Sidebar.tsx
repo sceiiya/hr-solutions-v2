@@ -23,8 +23,8 @@ export function Sidebar() {
   const iconClass = "w-5 h-5 md:w-6 md:h-6";
 
   return (
-    <div className="w-16 md:w-1/6 bg-emerald-400 text-slate-100 fixed left-0 top-[60px] bottom-0 md:bottom-auto overflow-hidden transition-all duration-500 ease-in-out z-40">
-      <nav className="mt-6">
+    <aside className="w-16 md:w-1/6 bg-emerald-400 text-slate-100 fixed left-0 top-[60px] bottom-0 md:bottom-auto overflow-hidden transition-all duration-500 ease-in-out z-40">
+      <nav aria-label="Sidebar" className="mt-6">
         <ul className="space-y-1">
           {/* Dashboard - All roles */}
           <li>
@@ -121,6 +121,6 @@ export function Sidebar() {
           </li>
         </ul>
       </nav>
-    </div>
+    </aside>
   );
 }

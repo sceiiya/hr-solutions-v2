@@ -9,7 +9,7 @@ export function Navbar() {
   const [showMobileMenu, setShowMobileMenu] = useState(false);
 
   return (
-    <nav className="bg-emerald-400 shadow-sm py-3 px-7 fixed top-0 w-full z-50" style={{ maxHeight: '60px' }}>
+    <nav aria-label="Primary" className="bg-emerald-400 shadow-sm py-3 px-7 fixed top-0 w-full z-50" style={{ maxHeight: '60px' }}>
       <div className="flex justify-between items-center mx-4 md:mx-11">
         <Link to="/" className="text-2xl font-bold text-slate-50 no-underline">
           HR Solutions

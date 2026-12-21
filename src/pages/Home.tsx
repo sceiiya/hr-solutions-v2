@@ -2,9 +2,12 @@ import { Link } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
 import { jobOpenings } from '../data/seedData';
 import { Briefcase, Users, Award, ArrowRight, MapPin, Clock } from 'lucide-react';
+import { usePageSeo } from '../hooks/usePageSeo';
+import { PAGE_SEO } from '../seo/pages';
 
 export function Home() {
   const { isAuthenticated, user } = useAuth();
+  usePageSeo(PAGE_SEO.home);
 
   if (isAuthenticated) {
     return (
@@ -82,7 +85,7 @@ export function Home() {
               <div className="w-14 h-14 bg-emerald-100 rounded-full flex items-center justify-center mx-auto mb-4">
                 <Briefcase className="w-7 h-7 text-emerald-600" />
               </div>
-              <h3 className="text-xl font-bold text-slate-800 mb-2">Job Applications</h3>
+              <h2 className="text-xl font-bold text-slate-800 mb-2">Job Applications</h2>
               <p className="text-slate-600">
                 Easy-to-use application system for candidates to apply for open positions.
               </p>
@@ -92,7 +95,7 @@ export function Home() {
               <div className="w-14 h-14 bg-emerald-100 rounded-full flex items-center justify-center mx-auto mb-4">
                 <Users className="w-7 h-7 text-emerald-600" />
               </div>
-              <h3 className="text-xl font-bold text-slate-800 mb-2">Employee Management</h3>
+              <h2 className="text-xl font-bold text-slate-800 mb-2">Employee Management</h2>
               <p className="text-slate-600">
                 Comprehensive tools to manage employee records, attendance, and more.
               </p>
@@ -102,7 +105,7 @@ export function Home() {
               <div className="w-14 h-14 bg-emerald-100 rounded-full flex items-center justify-center mx-auto mb-4">
                 <Award className="w-7 h-7 text-emerald-600" />
               </div>
-              <h3 className="text-xl font-bold text-slate-800 mb-2">Incentive Points</h3>
+              <h2 className="text-xl font-bold text-slate-800 mb-2">Incentive Points</h2>
               <p className="text-slate-600">
                 Reward employees with points that convert to real payroll bonuses.
               </p>

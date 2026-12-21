@@ -2,8 +2,11 @@ import { useState } from 'react';
 import { useData } from '../../context/DataContext';
 import { Clock, CheckCircle, XCircle, Eye, Filter } from 'lucide-react';
 import type { JobApplication } from '../../types';
+import { usePageSeo } from '../../hooks/usePageSeo';
+import { PAGE_SEO } from '../../seo/pages';
 
 export function AdminApplications() {
+  usePageSeo(PAGE_SEO.adminApplications);
   const { applications, updateApplicationStatus } = useData();
   const [viewingApp, setViewingApp] = useState<JobApplication | null>(null);
   const [filter, setFilter] = useState<'all' | 'processing' | 'approved' | 'rejected'>('all');

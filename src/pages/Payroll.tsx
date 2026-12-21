@@ -1,8 +1,11 @@
 import { useAuth } from '../context/AuthContext';
 import { useData } from '../context/DataContext';
 import { DollarSign, TrendingUp, Calendar, Download } from 'lucide-react';
+import { usePageSeo } from '../hooks/usePageSeo';
+import { PAGE_SEO } from '../seo/pages';
 
 export function Payroll() {
+  usePageSeo(PAGE_SEO.payroll);
   const { user } = useAuth();
   const { getPointsByUser } = useData();
   

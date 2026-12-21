@@ -3,11 +3,14 @@ import { useData } from '../context/DataContext';
 import { FileText, Clock, CheckCircle, XCircle, Eye } from 'lucide-react';
 import { useState } from 'react';
 import type { JobApplication } from '../types';
+import { usePageSeo } from '../hooks/usePageSeo';
+import { PAGE_SEO } from '../seo/pages';
 
 export function ApplicationStatus() {
   const { user } = useAuth();
   const { getApplicationsByUser } = useData();
   const [viewingApp, setViewingApp] = useState<JobApplication | null>(null);
+  usePageSeo(PAGE_SEO.applicationStatus);
 
   if (!user) return null;
 

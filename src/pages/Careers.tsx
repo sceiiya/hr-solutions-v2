@@ -1,8 +1,11 @@
 import { Link } from 'react-router-dom';
 import { jobOpenings } from '../data/seedData';
 import { MapPin, Clock, ArrowRight, Briefcase } from 'lucide-react';
+import { usePageSeo } from '../hooks/usePageSeo';
+import { PAGE_SEO } from '../seo/pages';
 
 export function Careers() {
+  usePageSeo(PAGE_SEO.careers);
   const activeJobs = jobOpenings.filter(job => job.isActive);
 
   return (
@@ -51,7 +54,7 @@ export function Careers() {
                 <p className="text-slate-600 mb-4">{job.description}</p>
                 
                 <div>
-                  <h4 className="font-semibold text-slate-700 mb-2">Requirements:</h4>
+                  <h3 className="font-semibold text-slate-700 mb-2">Requirements:</h3>
                   <ul className="list-disc list-inside text-slate-600 space-y-1">
                     {job.requirements.map((req, index) => (
                       <li key={index}>{req}</li>

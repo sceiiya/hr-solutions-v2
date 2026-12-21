@@ -11,10 +11,13 @@ import {
   CheckCircle,
   AlertCircle
 } from 'lucide-react';
+import { usePageSeo } from '../hooks/usePageSeo';
+import { PAGE_SEO } from '../seo/pages';
 
 export function Dashboard() {
   const { user } = useAuth();
   const { getApplicationsByUser, getPointsByUser, applications, getEmployees } = useData();
+  usePageSeo(PAGE_SEO.dashboard);
 
   if (!user) return null;
 
@@ -41,7 +44,7 @@ export function Dashboard() {
                 <FileText className="w-7 h-7 text-emerald-600" />
               </div>
               <div>
-                <h3 className="text-lg font-bold text-slate-800">Apply Now</h3>
+                <h2 className="text-lg font-bold text-slate-800">Apply Now</h2>
                 <p className="text-slate-500 text-sm">Submit a new job application</p>
               </div>
             </div>
@@ -53,7 +56,7 @@ export function Dashboard() {
                 <ClipboardList className="w-7 h-7 text-cyan-600" />
               </div>
               <div>
-                <h3 className="text-lg font-bold text-slate-800">Application Status</h3>
+                <h2 className="text-lg font-bold text-slate-800">Application Status</h2>
                 <p className="text-slate-500 text-sm">
                   {userApplications.length} application{userApplications.length !== 1 ? 's' : ''} submitted
                 </p>
@@ -67,7 +70,7 @@ export function Dashboard() {
                 <TrendingUp className="w-7 h-7 text-purple-600" />
               </div>
               <div>
-                <h3 className="text-lg font-bold text-slate-800">Browse Jobs</h3>
+                <h2 className="text-lg font-bold text-slate-800">Browse Jobs</h2>
                 <p className="text-slate-500 text-sm">View all open positions</p>
               </div>
             </div>
@@ -107,7 +110,7 @@ export function Dashboard() {
                   <Award className="w-7 h-7 text-emerald-600" />
                 </div>
                 <div>
-                  <h3 className="text-lg font-bold text-slate-800">My Points</h3>
+                  <h2 className="text-lg font-bold text-slate-800">My Points</h2>
                   <p className="text-slate-500 text-sm">View and manage your incentive points</p>
                 </div>
               </div>
@@ -119,7 +122,7 @@ export function Dashboard() {
                   <Users className="w-7 h-7 text-cyan-600" />
                 </div>
                 <div>
-                  <h3 className="text-lg font-bold text-slate-800">Team Directory</h3>
+                  <h2 className="text-lg font-bold text-slate-800">Team Directory</h2>
                   <p className="text-slate-500 text-sm">View your colleagues</p>
                 </div>
               </div>
@@ -131,7 +134,7 @@ export function Dashboard() {
                   <Clock className="w-7 h-7 text-purple-600" />
                 </div>
                 <div>
-                  <h3 className="text-lg font-bold text-slate-800">Attendance</h3>
+                  <h2 className="text-lg font-bold text-slate-800">Attendance</h2>
                   <p className="text-slate-500 text-sm">Track your attendance</p>
                 </div>
               </div>
@@ -198,7 +201,7 @@ export function Dashboard() {
                   <ClipboardList className="w-7 h-7 text-emerald-600" />
                 </div>
                 <div>
-                  <h3 className="text-lg font-bold text-slate-800">Applications</h3>
+                  <h2 className="text-lg font-bold text-slate-800">Applications</h2>
                   <p className="text-slate-500 text-sm">Review job applications</p>
                 </div>
               </div>
@@ -210,7 +213,7 @@ export function Dashboard() {
                   <Users className="w-7 h-7 text-cyan-600" />
                 </div>
                 <div>
-                  <h3 className="text-lg font-bold text-slate-800">Employees</h3>
+                  <h2 className="text-lg font-bold text-slate-800">Employees</h2>
                   <p className="text-slate-500 text-sm">Manage employee records</p>
                 </div>
               </div>
@@ -222,7 +225,7 @@ export function Dashboard() {
                   <Award className="w-7 h-7 text-purple-600" />
                 </div>
                 <div>
-                  <h3 className="text-lg font-bold text-slate-800">Award Points</h3>
+                  <h2 className="text-lg font-bold text-slate-800">Award Points</h2>
                   <p className="text-slate-500 text-sm">Give incentive points</p>
                 </div>
               </div>
@@ -234,7 +237,7 @@ export function Dashboard() {
                   <Users className="w-7 h-7 text-orange-600" />
                 </div>
                 <div>
-                  <h3 className="text-lg font-bold text-slate-800">Add Employee</h3>
+                  <h2 className="text-lg font-bold text-slate-800">Add Employee</h2>
                   <p className="text-slate-500 text-sm">Create new employee</p>
                 </div>
               </div>
